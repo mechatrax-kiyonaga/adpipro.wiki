@@ -157,15 +157,18 @@ echo 1 > buffer/enable
 
 データを取得します。
 ```
-root@raspberrypi:/sys/bus/iio/devices/iio:device0# hexdump /dev/iio\:device0
-0000000 ff00 a0f8 0000 0000 661f 2c05 1d9e 153e
-0000010 ff00 b7f8 0000 0000 ebb4 2c25 1d9e 153e
-0000020 7f00 ffff 0000 0000 f9a6 6db6 1da1 153e
-0000030 ff00 aff8 0000 0000 8aa0 6dd7 1da1 153e
+root@raspberrypi:/sys/bus/iio/devices/iio:device0# hexdump -C /dev/iio\:device0
+00000000  7f fe 05 00 00 00 00 00  79 da 72 68 16 ba 87 15  |........y.rh....|
+00000010  7f fd fa 00 00 00 00 00  4e 70 93 68 16 ba 87 15  |........Np.h....|
+00000020  7f fd be 00 00 00 00 00  c1 8a a9 cd 19 ba 87 15  |................|
+00000030  7f fd e4 00 00 00 00 00  fe 20 ca cd 19 ba 87 15  |......... ......|
+00000040  7f fe 05 00 00 00 00 00  4c bb ea cd 19 ba 87 15  |........L.......|
 ^C
 ```
-前半 64bit に変換結果が格納されています。  
-後半 64bit にタイムスタンプがナノ秒で格納されています。
+この設定ではデータが 16byte ごとに出力されます。  
+先頭 24bit に変換結果がビッグエンディアンで格納されています。  
+後半 64bit にタイムスタンプがリトルエンディアンで格納されています。  
+タイムスタンプの単位はナノ秒です。
 
 連続変換を停止します。
 ```
