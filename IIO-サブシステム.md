@@ -145,7 +145,7 @@ root@raspberrypi:/sys/bus/iio/devices/iio:device0# cat sampling_frequency
 root@raspberrypi:/sys/bus/iio/devices/iio:device0# echo 1 > scan_elements/in_voltage0-voltage0_en
 ```
 
-タイムスタンプを付加する場合には次の設定を行います。
+タイムスタンプを付加する設定を行います。
 ```
 root@raspberrypi:/sys/bus/iio/devices/iio:device0# echo 1 > scan_elements/in_timestamp_en
 ```
