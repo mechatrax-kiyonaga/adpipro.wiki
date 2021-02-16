@@ -167,7 +167,7 @@ root@raspberrypi:/sys/bus/iio/devices/iio:device0# hexdump -C /dev/iio\:device0
 ^C
 ```
 この設定ではデータが 16byte ごとに出力されます。  
-先頭 32bit に変換結果がビッグエンディアンで格納されています。  
+先頭 32bit 中の 24bit に変換結果がビッグエンディアンで格納されています。  
 後半 64bit にタイムスタンプがリトルエンディアンで格納されています。  
 タイムスタンプの単位はナノ秒です。
 
