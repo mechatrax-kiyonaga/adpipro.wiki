@@ -20,7 +20,9 @@ System: 32-bit / 64-bit
 Kernel version: 6.12
 Debian version: 12 (bookworm)
 ```
-※  32-bit 環境を使用する場合、[IIO サブシステム](https://github.com/mechatrax/adpipro/wiki/iio-%E3%82%B5%E3%83%96%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)は利用できません。詳細は次項をご覧ください。  
+
+> [!WARNING]
+> 32-bit 環境を使用する場合、[IIO サブシステム](https://github.com/mechatrax/adpipro/wiki/iio-サブシステム)は利用できません。詳細は次項をご覧ください。  
 
 ### 32-bit 環境での注意点
 Raspberry Pi 5 は、64-bit カーネルのみをサポートしており、32-bit カーネルを使用できません。  
