@@ -10,15 +10,15 @@
 
 ## ソフトウェア
 * パッケージ
-  + [1. SPI を利用する場合](../wiki/ソフトウェア#1-spi-を利用する場合)
-    - [1.1 python3-adpi](../wiki/ソフトウェア#11-python3-adpi)
-    - [1.2 adpi-utils-backend-spidev](../wiki/ソフトウェア#12-adpi-utils-backend-spidev)
-  + [2. IIO を利用する場合](../wiki/ソフトウェア#2-iio-を利用する場合)
-    - [2.1 adpi-firmware](../wiki/ソフトウェア#21-adpi-firmware)
-    - [2.2 adpi-utils-backend-iio](../wiki/ソフトウェア#22-adpi-utils-backend-iio)
-  + [3. 共通パッケージ](../wiki/ソフトウェア#3-共通パッケージ)
-    - [3.1 adpi-utils](../wiki/ソフトウェア#31-adpi-utils)
-    - [3.2 adpi-utils-backend](../wiki/ソフトウェア#31-adpi-utils-backend)
+  + [1. SPI を利用する場合](../wiki/パッケージ#1-spi-を利用する場合)
+    - [1.1 python3-adpi](../wiki/パッケージ#11-python3-adpi)
+    - [1.2 adpi-utils-backend-spidev](../wiki/パッケージ#12-adpi-utils-backend-spidev)
+  + [2. IIO を利用する場合](../wiki/パッケージ#2-iio-を利用する場合)
+    - [2.1 adpi-firmware](../wiki/パッケージ#21-adpi-firmware)
+    - [2.2 adpi-utils-backend-iio](../wiki/パッケージ#22-adpi-utils-backend-iio)
+  + [3. 共通パッケージ](../wiki/パッケージ#3-共通パッケージ)
+    - [3.1 adpi-utils](../wiki/パッケージ#31-adpi-utils)
+    - [3.2 adpi-utils-backend](../wiki/パッケージ#31-adpi-utils-backend)
 
 * セットアップ
   + [4GPi の SD イメージを使用する場合](../wiki/セットアップ#4gpi-の-sd-イメージを使用する場合)  
